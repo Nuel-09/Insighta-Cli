@@ -1,7 +1,7 @@
 {
   "name": "insighta-cli",
   "version": "0.1.0",
-  "description": "Global CLI for Insighta Labs+ (Stage 3) — PKCE GitHub login and API calls",
+  "description": "Global CLI for Insighta Labs+ (Stage 3) \u2014 PKCE GitHub login and API calls",
   "bin": {
     "insighta": "./cli.js"
   },
