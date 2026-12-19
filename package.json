@@ -8,7 +8,7 @@
   "main": "cli.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node cli.js",
+    "start": "node init && node cli.js",
     "test": "node --check cli.js && node --check lib/config.js && node --check lib/store.js && node --check lib/pkce.js && node --check lib/jwt.js && node --check lib/api.js && node --check lib/query.js && node --check lib/login.js"
   },
   "engines": {
